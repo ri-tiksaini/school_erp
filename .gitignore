@@ -1,0 +1,19 @@
+# Runtime data (never commit school databases, logs, backups, or secrets)
+data/
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging artifacts
+build/
+dist/
+*.egg-info/
+*.spec
+!packaging/school_erp.spec

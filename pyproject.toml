@@ -1,0 +1,11 @@
+[project]
+name = "school-erp"
+version = "0.1.0"
+description = "Offline-first School ERP desktop application built with Python 3.11+ and PyQt6."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v"

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=School ERP
+Comment=Offline-First School Management System
+Exec=/opt/school_erp/school_erp
+Terminal=false
+Categories=Office;Education;

@@ -1,0 +1,6 @@
+first_name,last_name,dob,gender,blood_group,phone,email,address,admission_date
+Aarav,Sharma,2014-05-12,Male,O+,9876543210,aarav.parent@example.com,12 Civil Lines,2026-04-01
+Ananya,Verma,2013-08-22,Female,A+,9876543211,ananya.parent@example.com,45 Model Town,2026-04-01
+Rohan,Gupta,2015-01-19,Male,B+,9876543212,rohan.parent@example.com,78 Shastri Nagar,2026-04-01
+Priya,Singh,2014-11-03,Female,AB+,9876543213,priya.parent@example.com,91 Ram Ganga Vihar,2026-04-01
+Kabir,Patel,2012-03-27,Male,O-,9876543214,kabir.parent@example.com,14 Gandhi Nagar,2026-04-01
